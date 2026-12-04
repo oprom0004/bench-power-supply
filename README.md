@@ -1,6 +1,6 @@
 # Bench Power Supply
 
-https://benchpowersupply.com
+[https://benchpowersupply.com](https://benchpowersupply.com)
 
 Bench Power Supply is a resource for choosing a bench power supply for lab and automated test equipment (ATE) work. It covers what to look for in a bench power supply, from output range and accuracy to programming, control interfaces, and noise performance, so engineers can match the right supply to the job.
 
@@ -28,4 +28,4 @@ When comparing bench power supplies, consider:
 
 ## Learn more
 
-https://benchpowersupply.com
+[https://benchpowersupply.com](https://benchpowersupply.com)
